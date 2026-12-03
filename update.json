@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "version": "0.1.6",
+  "version": "0.1.7",
   "win-x64": {
-    "url": "https://github.com/eric2100/KeyCase-Updates/releases/download/v0.1.6/KeyCase-0.1.6-win-x64.exe",
-    "sha256": "d689952907f420a88a79e0eb83daa5db8423802bab4e420f3625d86982224209",
-    "size": 78479821
+    "url": "https://github.com/eric2100/KeyCase-Updates/releases/download/v0.1.7/KeyCase-0.1.7-win-x64.exe",
+    "sha256": "3322ed9398e1ee5826731e21dd81485221aa4bb79ac3c175c3238b05f88d1068",
+    "size": 78482295
   }
 }
