@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "version": "0.1.4",
+  "win-x64": {
+    "url": "https://github.com/eric2100/KeyCase-Updates/releases/download/v0.1.4/KeyCase-0.1.4-win-x64.exe",
+    "sha256": "0a959aeedd1a8e6095f4b7c2b3813dda1f59dfc042f130452c8ccc5c09072c6d",
+    "size": 67623708
+  }
+}
