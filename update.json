@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "version": "0.1.17",
+  "version": "0.1.18",
   "win-x64-shared": {
-    "url": "https://github.com/eric2100/KeyCase-Updates/releases/download/v0.1.17/KeyCase-0.1.17-win-x64-shared.exe",
-    "sha256": "61204ee2e218494c9a84216ce8a0d9ba3fdadcfd49badfe95a6fa72008075979",
+    "url": "https://github.com/eric2100/KeyCase-Updates/releases/download/v0.1.18/KeyCase-0.1.18-win-x64-shared.exe",
+    "sha256": "237d7bf74e8c07930d734165665b9674ff8f5a07039f459b23fb8b4ac378784d",
     "size": 333475
   },
   "win-x64": {
-    "url": "https://github.com/eric2100/KeyCase-Updates/releases/download/v0.1.17/KeyCase-0.1.17-win-x64.exe",
-    "sha256": "3246f9d2b4b31458e810fc8ba23b078e82df713097a8f6c5d2e1ba018e8c5a94",
-    "size": 67710563
+    "url": "https://github.com/eric2100/KeyCase-Updates/releases/download/v0.1.18/KeyCase-0.1.18-win-x64.exe",
+    "sha256": "ba53d886071a234940a54f67fca4005da316e2607eaf6a1c92dc84ee260bb53b",
+    "size": 67710568
   }
 }
